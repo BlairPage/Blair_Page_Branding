@@ -59,9 +59,9 @@ Use clear, confident, evidence-based language. Emphasize enterprise support, sys
 
 ## Portfolio and professional links
 
-- [Official portfolio](https://blairyfairy.github.io/BlairPage/)
-- [Career title directory](https://blairyfairy.github.io/BlairPage/Blairs_Job_Titles_ATS.html)
-- [Digital portfolio card](https://blairyfairy.github.io/portfolio-card/)
+- [Official portfolio](https://blairpage.github.io/BlairPage/)
+- [Career title directory](https://blairpage.github.io/BlairPage/Blairs_Job_Titles_ATS.html)
+- [Digital portfolio card](https://blairpage.github.io/portfolio-card/)
 
 Additional links are catalogued in `00_START_HERE/Portfolio_Link_Directory.csv`.
 

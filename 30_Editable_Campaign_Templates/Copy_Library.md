@@ -7,7 +7,7 @@ Enterprise L3 Support Engineer | Linux Infrastructure & Managed Hosting | Techni
 Blair Page brings extensive experience in Linux systems, managed hosting, technical escalation workflows, cloud platforms, and production application support. The portfolio also highlights database operations, digital commerce platforms, and cross-functional technology interests.
 
 ## Recruiter message
-I am exploring opportunities in enterprise technical support, Linux infrastructure, managed hosting, and cloud platform operations. My portfolio includes production troubleshooting, escalation support, application hosting, and related technical work. You can review my background at https://blairyfairy.github.io/BlairPage/.
+I am exploring opportunities in enterprise technical support, Linux infrastructure, managed hosting, and cloud platform operations. My portfolio includes production troubleshooting, escalation support, application hosting, and related technical work. You can review my background at https://blairpage.github.io/BlairPage/.
 
 ## Event introduction
 Technology professional focused on enterprise Linux support, complex troubleshooting, managed application platforms, and cloud operations.

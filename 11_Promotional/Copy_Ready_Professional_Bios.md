@@ -13,8 +13,8 @@ Enterprise Linux and managed applications support across AWS, OpenStack, cPanel,
 Technology and digital commerce professional with training interests in fashion, luxury brand management, product experiences, and omnichannel operations. Training does not establish retail management employment.
 
 ## Contact / portfolio
-https://blairyfairy.github.io/BlairPage/
-https://blairyfairy.github.io/BlairPage/Blairs_Job_Titles_ATS.html
+https://blairpage.github.io/BlairPage/
+https://blairpage.github.io/BlairPage/Blairs_Job_Titles_ATS.html
 
 ## Evidence rules
 Do not claim formal staff management, direct reports, mentoring or completed degree/certification unless independently evidenced. career-focused are modeled estimates only.
